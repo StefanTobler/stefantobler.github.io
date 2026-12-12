@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T01:37:48.918Z",
+  "generatedAt": "2026-12-12T01:35:43.720Z",
   "source": "Cloudflare GraphQL Analytics API",
   "metric": "pageViews",
   "retention": "append-only",
   "period": {
-    "days": 490,
+    "days": 491,
     "start": "2025-08-08",
-    "endExclusive": "2026-12-11",
-    "completeThrough": "2026-12-10",
+    "endExclusive": "2026-12-12",
+    "completeThrough": "2026-12-11",
     "timezone": "UTC"
   },
   "sites": [
@@ -16,8 +16,8 @@
       "domain": "stefantobler.com",
       "label": "Stefan Tobler",
       "kind": "personal",
-      "historyViews": 75735,
-      "trailing30Views": 7252,
+      "historyViews": 75896,
+      "trailing30Views": 7223,
       "daily": [
         {
           "date": "2025-08-08",
@@ -1978,6 +1978,10 @@
         {
           "date": "2026-12-10",
           "views": 215
+        },
+        {
+          "date": "2026-12-11",
+          "views": 161
         }
       ]
     },
@@ -1985,8 +1989,8 @@
       "domain": "trphy.dev",
       "label": "TRPHY",
       "kind": "project",
-      "historyViews": 136165,
-      "trailing30Views": 14200,
+      "historyViews": 136804,
+      "trailing30Views": 13601,
       "daily": [
         {
           "date": "2025-08-08",
@@ -3947,6 +3951,10 @@
         {
           "date": "2026-12-10",
           "views": 42
+        },
+        {
+          "date": "2026-12-11",
+          "views": 639
         }
       ]
     },
@@ -3954,8 +3962,8 @@
       "domain": "apartments.fyi",
       "label": "apartments.fyi",
       "kind": "project",
-      "historyViews": 62044,
-      "trailing30Views": 26552,
+      "historyViews": 63106,
+      "trailing30Views": 26854,
       "daily": [
         {
           "date": "2025-08-08",
@@ -5916,6 +5924,10 @@
         {
           "date": "2026-12-10",
           "views": 354
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1062
         }
       ]
     },
@@ -5923,8 +5935,8 @@
       "domain": "wikiwander.app",
       "label": "Wiki Wander",
       "kind": "project",
-      "historyViews": 16651,
-      "trailing30Views": 2963,
+      "historyViews": 16735,
+      "trailing30Views": 2967,
       "daily": [
         {
           "date": "2025-08-08",
@@ -7885,6 +7897,10 @@
         {
           "date": "2026-12-10",
           "views": 89
+        },
+        {
+          "date": "2026-12-11",
+          "views": 84
         }
       ]
     }
