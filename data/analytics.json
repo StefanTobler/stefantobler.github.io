@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T00:12:41.151Z",
+  "generatedAt": "2026-12-13T23:52:07.489Z",
   "source": "Cloudflare GraphQL Analytics API",
   "metric": "pageViews",
   "retention": "append-only",
